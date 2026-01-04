@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+    <style>
+        body{
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .t{
+            background-color: aquamarine;
+            padding: 100px;
+            border-radius: 20px;
+        }
+        input{padding: 20px;
+            width: 150px;
+        }
+    </style>
+    <body>
+        
+    </body>
+    <div class="c1">
+        <h1>welcome</h1>
+        <p class="f"></p>
+        <div class="g">
+            <input id="name" type="text" placeholder="Entrer ">
+        </div>
+
+        </form>
+        you must be 16 years old <br>
+        <input type="date"><br><br><br>
+        <input type="submit"value="verifier">
+    </div>
+    <script>
+        function age(){
+            let mt=new date();
+            let dn=new date(document.getElementById("dn").value);
+            let age=mt.getfullyear();
+            if(age<16){
+                msg_err.textContent="vous avoir 16 ans pour inscrit.";
+                msg_err.style.color="red";}
+                else{
+                    msg_err.textContent="tu plus de 16 ans,tu peut inscrit";
+                    msg_err.style.color="green";
+                }
+                
+            }
+        
+                            
+
+
+                            
+
+
+                            
+        
+    </script>
+    
+</body>
+</html>
